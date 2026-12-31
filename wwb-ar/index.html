@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>When the World Was Brighter — AR</title>
+<style>
+html,body{margin:0;height:100%;background:#000;color:#fff;font-family:Georgia,serif;overflow:hidden;touch-action:none}
+#stage{position:fixed;inset:0}
+.ui{position:fixed;z-index:10;left:0;right:0;text-align:center}
+#start{top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#000;gap:18px;padding:24px}
+h1{font-weight:400;letter-spacing:.2em;text-transform:uppercase;font-size:18px;margin:0}
+p{margin:0;opacity:.7;font-style:italic;font-size:14px}
+button,a.b{font:14px Georgia,serif;letter-spacing:.1em;color:#fff;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.6);border-radius:30px;padding:12px 24px;text-decoration:none}
+#hint{top:calc(16px + env(safe-area-inset-top));font-size:13px;font-style:italic;text-shadow:0 0 6px #000;pointer-events:none}
+#bar{bottom:calc(18px + env(safe-area-inset-bottom));display:none;gap:10px;justify-content:center}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/"}}</script>
+</head><body>
+<div id="stage"></div>
+<div class="ui" id="hint"></div>
+<div class="ui" id="start">
+  <h1>When the World<br>Was Brighter</h1><p id="sub"></p>
+  <button id="go">Open camera</button><button id="nocam">Watch without the ticket</button>
+</div>
+<div class="ui" id="bar"><button id="replay">Replay</button></div>
+<script type="module" src="./app.js"></script>
+</body></html>
